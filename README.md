@@ -1,5 +1,15 @@
-## Hi there 👋
+# Hi, I'm Nilesh Chaudhari 👋
 
+Aspiring Data Analyst | B.Tech Computer Engineering (2027)
+
+**Skills:** SQL (MySQL) · Excel (Power Query, VBA) · Power BI (DAX) · Tableau
+
+## Projects
+- [Olist E-commerce Analysis](https://github.com/nilesh-chaudhari-5823/Olist-E-Commerce-Analysis): orders, payments, delivery and reviews
+- [Manufacturing Analytics](https://github.com/nilesh-chaudhari-5823/Manufacturing-Analytics): Power BI dashboard on production, rejection and wastage
+- [Indian Road Accident Analysis](https://github.com/nilesh-chaudhari-5823/indian-road-analysis): Excel dashboard on 20,000 records
+
+📫 [LinkedIn](https://www.linkedin.com/in/nileshchaudhari-b52983382)
 <!--
 **nilesh-chaudhari-5823/nilesh-chaudhari-5823** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
