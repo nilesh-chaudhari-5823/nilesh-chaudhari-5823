@@ -9,7 +9,7 @@ Aspiring Data Analyst | B.Tech Computer Engineering (2027)
 - [Manufacturing Analytics](https://github.com/nilesh-chaudhari-5823/Manufacturing-Analytics): Power BI dashboard on production, rejection and wastage
 - [Indian Road Accident Analysis](https://github.com/nilesh-chaudhari-5823/indian-road-analysis): Excel dashboard on 20,000 records
 
-📫 [LinkedIn](https://www.linkedin.com/in/nileshchaudhari-b52983382)
+📫 [LinkedIn](https://www.linkedin.com/in/nilesh-chaudhari-b52983382)
 <!--
 **nilesh-chaudhari-5823/nilesh-chaudhari-5823** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
